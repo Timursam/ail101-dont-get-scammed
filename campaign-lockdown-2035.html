@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10100e">
+<title>Campaign Lockdown • FutureJob 2035</title>
+<style>
+:root{color-scheme:dark;--bg:#10100e;--panel:#191917;--ink:#faf6eb;--muted:#c1bcb0;--acid:#e9fa78;--red:#ff987b;--line:#424039;--mono:ui-monospace,Menlo,Consolas,monospace;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.55}a{color:var(--acid)}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acid);outline-offset:4px}[hidden]{display:none!important}h1,h2,h3,p,blockquote{margin:0}p+p{margin-top:10px}.shell{width:min(1160px,calc(100% - 42px));margin:auto}.mast{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}.mono{font:700 .85rem/1.45 var(--mono);text-transform:uppercase;letter-spacing:.07em}.mast a{text-decoration:none}.mast a:hover{text-decoration:underline}.identity{color:var(--muted);text-align:right}.grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(240px,1fr);gap:16px;margin:20px 0}.card{border:1px solid var(--line);background:var(--panel);border-radius:14px;overflow:hidden}.game{min-height:490px}.hero{position:relative;min-height:490px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;isolation:isolate;padding:clamp(24px,5vw,55px);background:radial-gradient(ellipse at 100% 0%,#39321e 0%,transparent 65%),var(--panel)}.hero::after{position:absolute;inset:0;content:"";z-index:-1;pointer-events:none;background:repeating-linear-gradient(115deg,transparent 0 28px,#ececa30d 29px 30px);mask-image:linear-gradient(to bottom left,#000,transparent 78%)}.overline{color:var(--acid)}h1{font-size:clamp(2.85rem,7.4vw,6.15rem);line-height:.81;letter-spacing:-.085em;margin:20px 0 8px;font-weight:900}h1 span{color:var(--acid)}.premise{color:var(--muted);max-width:48ch;margin:18px 0 22px}.primary{border:1px solid var(--acid);background:var(--acid);color:#171b0b;padding:10px 15px;border-radius:7px;font-weight:800}.primary:hover{background:#f4ffae}.live{padding:clamp(20px,4vw,38px)}.live:focus{outline:none}.live h2{font-size:clamp(2rem,4.3vw,3.65rem);line-height:1;letter-spacing:-.06em;margin:9px 0 15px}.pulse{border-left:3px solid var(--red);margin:16px 0;padding:9px 0 9px 13px;background:#20201b}.pulse b{color:var(--red);display:block}.choices{display:grid;gap:8px;margin-top:17px}.option{background:#22221d;border:1px solid #58564b;border-radius:8px;text-align:left;padding:10px 13px}.option:hover:not(:disabled){border-color:var(--acid);background:#303120}.option[aria-pressed=true]{border-color:var(--acid);color:var(--acid)}.option:disabled{cursor:default}.result{margin-top:14px;padding:11px 13px;border-radius:8px;background:#23271a;border:1px solid #4c5836}.result[data-risk=true]{background:#2c201b;border-color:#6b4537}.result strong{color:var(--acid)}.result[data-risk=true] strong{color:var(--red)}.next{margin-top:12px}.sidebar{display:flex;flex-direction:column}.brief{padding:20px}.brief h2{font-size:1.25rem;letter-spacing:-.025em;margin:3px 0 9px}.brief p{color:var(--muted)}.shift{list-style:none;padding:0;margin:18px 0 0}.shift li{border-top:1px solid var(--line);padding:10px 0;display:flex;justify-content:space-between;gap:8px;color:var(--muted)}.shift li[aria-current=step]{color:var(--acid)}.shift time{font-family:var(--mono)}.source{border-top:1px solid var(--line);margin-top:auto;padding:15px 20px;color:var(--muted);font-size:.89rem}.source summary{cursor:pointer;color:var(--ink);font-weight:700}.source p{margin-top:9px}.dossier{margin:20px 0 40px}.dossier h2{font-size:clamp(1.75rem,4vw,2.8rem);letter-spacing:-.05em;margin:0 0 4px}.dossier>p{color:var(--muted);margin-bottom:13px}.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.role{padding:15px;--accent:var(--acid);border-top:3px solid var(--accent)}.role:nth-child(2){--accent:#a9d7ff}.role:nth-child(3){--accent:var(--red)}.role h3{color:var(--accent)}.role ol{margin:9px 0 0;padding-left:20px}.role li+li{margin-top:8px}.role li span{display:block;font-size:.9rem;color:var(--muted)}.score{display:inline-block;color:var(--acid);font-weight:850;margin:8px 0}.log{padding-left:20px}.log li{margin-bottom:7px}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:14px}@media(max-width:760px){.grid,.roles{grid-template-columns:1fr}.hero,.game{min-height:0}.hero{padding-block:42px}.brief{padding:15px}.shift{margin-top:11px}.source{padding:13px 15px}}@media(max-width:380px){.shell{width:calc(100% - 24px)}.mast{font-size:.77rem}}@media(prefers-reduced-motion:no-preference){.primary,.option{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header class="shell mast"><span class="mono">FutureJob / 2035</span><a href="#dossier" class="mono">Six-task dossier</a></header>
+<main class="shell">
+<div class="grid">
+<section class="card game" aria-label="Campaign Lockdown game">
+<div id="start" class="hero">
+<p class="mono overline">Tashkent · Open-day campaign</p>
+<h1>Campaign<br><span>Lockdown</span></h1>
+<p class="premise">The admissions team expects a launch plan by 18:00. The AI wants to move fast. You’re the market research analyst signing off on the evidence. Three decisions stand between you and the deadline.</p>
+<button id="start-button" class="primary" type="button">Start the shift</button>
+</div>
+<div id="scene" class="live" tabindex="-1" hidden>
+<p id="scene-time" class="mono overline"></p>
+<h2 id="scene-title"></h2>
+<p id="scene-story"></p>
+<blockquote class="pulse"><b id="scene-source" class="mono"></b><span id="scene-message"></span></blockquote>
+<div id="options" class="choices" aria-label="Choose an action"></div>
+<div id="feedback" class="result" role="status" hidden></div>
+<button id="next" type="button" class="primary next" hidden>Continue</button>
+</div>
+<div id="ending" class="live" tabindex="-1" hidden>
+<p class="mono overline">18:00 · Shift closed</p>
+<h2 id="ending-title"></h2>
+<p id="score" class="score"></p>
+<p id="ending-story"></p>
+<ol id="log" class="log"></ol>
+<div class="actions"><button type="button" class="primary" id="replay">Play another shift</button><a href="#dossier">Review the six tasks</a></div>
+</div>
+</section>
+<aside class="card sidebar" aria-label="Mission brief">
+<div class="brief">
+<p class="mono overline">Your role</p>
+<h2>Market Research Analyst</h2>
+<p>Business Administration. You’re helping a university decide how to reach prospective students.</p>
+<ol class="shift"><li><span>Morning · Monitoring</span><time datetime="08:45">08:45</time></li><li><span>Afternoon · Evidence</span><time datetime="13:30">13:30</time></li><li><span>Evening · Sign-off</span><time datetime="17:45">17:45</time></li></ol>
+</div>
+<details class="source"><summary>What’s real?</summary><p>The role and its tasks are based on <a href="https://www.onetonline.org/link/summary/13-1161.00">O*NET’s occupational profile</a>. The campaign, figures and AI tools are fictional examples set in 2035.</p></details>
+</aside>
+</div>
+<section class="dossier" id="dossier" aria-labelledby="dossier-title">
+<h2 id="dossier-title">Six-task dossier</h2>
+<p>Six tasks analysts perform today, grouped by who would handle them in this 2035 shift.</p>
+<div class="roles">
+<article class="card role"><h3>AI Does It</h3><ol>
+<li><strong>Monitor competitor activity</strong><span>AI logs public rival events and campaign messages on its own.</span></li>
+<li><strong>Compile campaign metrics</strong><span>AI refreshes aggregate registration charts from approved dashboards.</span></li>
+</ol></article>
+<article class="card role"><h3>AI Helps</h3><ol start="3">
+<li><strong>Design a survey</strong><span>AI drafts questions. I remove leading wording and approve the final survey.</span></li>
+<li><strong>Analyze audience preferences</strong><span>AI groups responses. I check who answered and decide what the results support.</span></li>
+</ol></article>
+<article class="card role"><h3>Must Stay Human</h3><ol start="5">
+<li><strong>Interview prospective students</strong><span>I ask permission, listen and adapt my questions to what each student says.</span></li>
+<li><strong>Recommend a campaign strategy</strong><span>I explain the trade-offs to admissions and sign the recommendation.</span></li>
+</ol></article>
+</div>
+</section>
+</main>
+<script>
+const cases = [
+  {
+    time: '08:45 · Morning',
+    title: 'Two alerts before coffee',
+    story: 'I need to find out what keeps prospective students from registering. My AI can update the competitor tracker and the aggregate registration dashboard from approved sources before I start the research.',
+    source: 'AI · Monitoring alert',
+    message: 'Three rival events have new dates. Yesterday’s campaign registrations are ready to import. What should I handle?',
+    choices: [
+      {label:'Let AI update both trackers while I set the research question.', good:true, feedback:'I spend the morning defining what we need to learn. AI keeps both trackers current.', log:'AI handled monitoring and metrics. I set the research question.'},
+      {label:'Copy both trackers by hand before starting the research.', good:false, feedback:'The figures are ready, but manual copying leaves less time to plan how to learn what students need.', log:'Manual tracking used time I could have spent on research.'}
+    ]
+  },
+  {
+    time: '13:30 · Afternoon',
+    title: 'The 46% problem',
+    story: 'AI grouped the survey responses and drafted a follow-up question. I open the sample report and see that 84 of 100 respondents already follow our university.',
+    source: 'AI · Survey draft',
+    message: '46% picked scholarships and costs as their top concern. Draft question: “How much would our excellent scholarship program help you?”',
+    choices: [
+      {label:'Use the 46% as a citywide finding and send the draft survey.', good:false, feedback:'The result describes this sample. The word “excellent” also pushes respondents toward a positive answer.', log:'The draft overstated the evidence and kept a leading question.'},
+      {label:'Limit the finding to the sample, rewrite the question and recruit beyond our followers.', good:true, feedback:'I approve “What information about scholarships, if any, would help you decide whether to attend?” and label the 46% as a survey finding.', log:'I verified the sample, corrected the wording and approved the next survey.'}
+    ]
+  },
+  {
+    time: '17:45 · Evening',
+    title: 'Who signs the launch plan?',
+    story: 'The team wants a decision in 15 minutes. A student agrees to talk and tells me that the eligibility rules matter more than the size of the scholarship.',
+    source: 'Admissions lead · Incoming message',
+    message: 'Should we spend the full campaign budget on scholarship ads tonight? I need your recommendation.',
+    choices: [
+      {label:'Ask a follow-up, then personally recommend a one-channel FAQ test.', good:true, feedback:'I ask which eligibility rule is unclear. I recommend answering that question in a short FAQ, tracking registrations and reviewing the evidence before expanding.', log:'I listened to a student and signed a limited pilot recommendation.'},
+      {label:'Let AI send and sign a full launch recommendation.', good:false, feedback:'The launch decision commits a budget on limited evidence. The admissions team still needs a person to explain the trade-offs and own the recommendation.', log:'An automated sign-off left the recommendation without a human owner.'}
+    ]
+  }
+];
+
+const get = id => document.getElementById(id);
+const shift = [...document.querySelectorAll('.shift li')];
+let step = 0;
+let decisions = [];
+
+function startGame() {
+  step = 0;
+  decisions = [];
+  get('start').hidden = true;
+  get('ending').hidden = true;
+  showScene();
+}
+
+function showScene() {
+  const current = cases[step];
+  get('scene').hidden = false;
+  for (const [index, item] of shift.entries()) {
+    if (index === step) item.setAttribute('aria-current', 'step');
+    else item.removeAttribute('aria-current');
+  }
+  get('scene-time').textContent = current.time;
+  get('scene-title').textContent = current.title;
+  get('scene-story').textContent = current.story;
+  get('scene-source').textContent = current.source;
+  get('scene-message').textContent = current.message;
+  get('feedback').hidden = true;
+  get('next').hidden = true;
+  get('scene').focus();
+
+  get('options').replaceChildren(...current.choices.map(choice => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'option';
+    button.setAttribute('aria-pressed', 'false');
+    button.textContent = choice.label;
+    button.addEventListener('click', () => recordDecision(choice, button));
+    return button;
+  }));
+}
+
+function recordDecision(choice, selected) {
+  decisions.push(choice);
+  for (const button of get('options').children) {
+    button.setAttribute('aria-pressed', String(button === selected));
+    button.disabled = true;
+  }
+  const feedback = get('feedback');
+  const verdict = document.createElement('strong');
+  verdict.textContent = choice.good ? 'Decision cleared. ' : 'Risk flagged. ';
+  feedback.dataset.risk = String(!choice.good);
+  feedback.replaceChildren(verdict, choice.feedback);
+  feedback.hidden = false;
+  get('next').textContent = step === cases.length - 1 ? 'Read the debrief' : 'Continue the shift';
+  get('next').hidden = false;
+  get('next').focus();
+}
+
+function showEnding() {
+  const score = decisions.filter(choice => choice.good).length;
+  const approved = score === cases.length;
+  get('scene').hidden = true;
+  shift.forEach(item => item.removeAttribute('aria-current'));
+  get('ending-title').textContent = approved ? 'Pilot cleared for launch' : 'Campaign returned for review';
+  get('score').textContent = score + ' / ' + cases.length + ' decisions cleared';
+  get('ending-story').textContent = approved
+    ? 'Admissions approves the FAQ pilot. I’ll review registrations after the test and decide what the results support.'
+    : 'Admissions holds the campaign while I address the risks in my shift log.';
+  get('log').replaceChildren(...decisions.map(choice => {
+    const item = document.createElement('li');
+    item.textContent = choice.log;
+    return item;
+  }));
+  get('ending').hidden = false;
+  get('ending').focus();
+}
+
+get('start-button').addEventListener('click', startGame);
+get('replay').addEventListener('click', startGame);
+get('next').addEventListener('click', () => {
+  step += 1;
+  if (step === cases.length) showEnding();
+  else showScene();
+});
+</script>
+</body>
+</html>
